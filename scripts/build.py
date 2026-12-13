@@ -125,11 +125,11 @@ def build(theme, stats):
         s.append(txt(830, y, value, 'bright', 12.6))
 
     for y, title, value in [
-        (141, 'OS', 'Arch Linux, Windows 11, iOS, Android 14'),
+        (141, 'OS', 'Fedora, Windows 11, iOS, Android 14'),
         (164, 'Uptime', personal_uptime()),
         (187, 'Host', 'Lenovo ThinkPad L14 Gen 2'),
         (210, 'CPU', 'Intel Core i7-1165G7'),
-        (233, 'WM', 'Hyprland'),
+        (233, 'DE', 'Gnome'),
         (256, 'Editor', 'VSCodium')
     ]:
         row(y, title, value)
