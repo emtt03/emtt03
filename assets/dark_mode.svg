@@ -45,19 +45,19 @@
 <path d="M474 110H1157" stroke="#30363d" stroke-width="1"/>
 <text x="482" y="141" class="label" font-size="13" >OS:</text>
 <path d="M685 136H813" stroke="#617181" stroke-width="1.15" stroke-dasharray="1.5 5.6"/>
-<text x="830" y="141" class="bright" font-size="12.6" >Arch Linux, Windows 11, iOS, Android 14</text>
+<text x="830" y="141" class="bright" font-size="12.6" >Fedora, Windows 11, iOS, Android 14</text>
 <text x="482" y="164" class="label" font-size="13" >Uptime:</text>
 <path d="M685 159H813" stroke="#617181" stroke-width="1.15" stroke-dasharray="1.5 5.6"/>
-<text x="830" y="164" class="bright" font-size="12.6" >17y 8m 10d</text>
+<text x="830" y="164" class="bright" font-size="12.6" >17y 8m 11d</text>
 <text x="482" y="187" class="label" font-size="13" >Host:</text>
 <path d="M685 182H813" stroke="#617181" stroke-width="1.15" stroke-dasharray="1.5 5.6"/>
 <text x="830" y="187" class="bright" font-size="12.6" >Lenovo ThinkPad L14 Gen 2</text>
 <text x="482" y="210" class="label" font-size="13" >CPU:</text>
 <path d="M685 205H813" stroke="#617181" stroke-width="1.15" stroke-dasharray="1.5 5.6"/>
 <text x="830" y="210" class="bright" font-size="12.6" >Intel Core i7-1165G7</text>
-<text x="482" y="233" class="label" font-size="13" >WM:</text>
+<text x="482" y="233" class="label" font-size="13" >DE:</text>
 <path d="M685 228H813" stroke="#617181" stroke-width="1.15" stroke-dasharray="1.5 5.6"/>
-<text x="830" y="233" class="bright" font-size="12.6" >Hyprland</text>
+<text x="830" y="233" class="bright" font-size="12.6" >Gnome</text>
 <text x="482" y="256" class="label" font-size="13" >Editor:</text>
 <path d="M685 251H813" stroke="#617181" stroke-width="1.15" stroke-dasharray="1.5 5.6"/>
 <text x="830" y="256" class="bright" font-size="12.6" >VSCodium</text>
@@ -97,7 +97,7 @@
 <text x="480" y="556" class="label" font-size="14" >GitHub Stats</text>
 <path d="M601 551H1157" stroke="#30363d"/>
 <text x="482" y="584" class="label" font-size="12.8" >Repos:</text>
-<text x="568" y="584" class="bright" font-size="12.8" >2</text>
+<text x="568" y="584" class="bright" font-size="12.8" >1</text>
 <text x="693" y="584" class="label" font-size="12.8" >Followers:</text>
 <text x="806" y="584" class="bright" font-size="12.8" >0</text>
 <text x="939" y="584" class="label" font-size="12.8" >Following:</text>
