@@ -129,7 +129,7 @@ def build(theme, stats):
         (164, 'Uptime', personal_uptime()),
         (187, 'Host', 'Lenovo ThinkPad L14 Gen 2'),
         (210, 'CPU', 'Intel Core i7-1165G7'),
-        (233, 'WM', 'Sway'),
+        (233, 'WM', 'Hyprland'),
         (256, 'Editor', 'VSCodium')
     ]:
         row(y, title, value)
@@ -137,7 +137,7 @@ def build(theme, stats):
     for y, title, value in [
         (294, 'Languages.Programming', 'Python, JavaScript'),
         (317, 'Languages.Web', 'HTML, CSS'),
-        (340, 'Tools.AI', 'Codex, Claude Code'),
+        (340, 'Tools.AI', 'Codex),
         (363, 'Tools.Hardware', 'Arduino, Raspberry Pi, Git'),
         (386, 'Web.Hosting', 'Cloudflare Pages')
     ]:
